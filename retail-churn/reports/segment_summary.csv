@@ -1,0 +1,5 @@
+segment,customers,recency,frequency,monetary,revenue,revenue_share_pct
+At Risk,1190,53.0,4.0,1322.6,1963290.0,23.5
+Champions,701,8.0,10.0,3740.1,5398360.4,64.6
+Lost / Hibernating,1631,173.0,1.0,291.0,549409.9,6.6
+Recent / Promising,816,16.0,2.0,471.1,446843.7,5.3

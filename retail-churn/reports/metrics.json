@@ -1,0 +1,31 @@
+{
+  "churn_window_days": 60,
+  "cutoff": "2011-10-11",
+  "customers": 3741,
+  "churn_rate": 0.5244587008821171,
+  "selected_model": "random_forest",
+  "out_of_time_roc_auc": 0.7398401271144436,
+  "models": {
+    "logistic_regression": {
+      "cv_roc_auc": 0.7544946647953477,
+      "test_roc_auc": 0.7368842382136833,
+      "precision": 0.6956521739130435,
+      "recall": 0.7735368956743003,
+      "f1": 0.7325301204819277,
+      "best_params": {
+        "model__C": 0.1
+      }
+    },
+    "random_forest": {
+      "cv_roc_auc": 0.7557634134414414,
+      "test_roc_auc": 0.7349758412671183,
+      "precision": 0.6816143497757847,
+      "recall": 0.7735368956743003,
+      "f1": 0.7246722288438617,
+      "best_params": {
+        "model__max_depth": 8,
+        "model__min_samples_leaf": 5
+      }
+    }
+  }
+}
